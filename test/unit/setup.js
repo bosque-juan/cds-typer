@@ -2,7 +2,7 @@ const { fs } = require('@sap/cds/lib/utils/cds-utils')
 const util = require('../util')
 
 module.exports = () => {
-    const base = util.locations.testOutputBase
+    const base = util.locations.unit.base
 
     try {
         fs.unlinkSync(base)
